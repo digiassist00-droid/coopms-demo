@@ -1,0 +1,10 @@
+{
+  "name": "goodwill-coop",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Goodwill Cooperative — Member's Account Book (installable web app + server functions)",
+  "engines": { "node": "22.x" },
+  "dependencies": {
+    "firebase-admin": "13.10.0"
+  }
+}

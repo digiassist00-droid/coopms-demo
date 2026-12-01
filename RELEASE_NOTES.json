@@ -1,0 +1,63 @@
+{
+  "app": "coop-management",
+  "source_of_truth": "This file (L0 app on its own Firebase; it does not read the platform table). Seed a copy into the platform release_notes table per release for the Control Plane timeline.",
+  "entries": [
+    {
+      "version": "9.2.0",
+      "date": "2026-12-02",
+      "title": "One-tap reporting",
+      "type": "new",
+      "bullets": [
+        "A Report now button on the Free plan health card sends a fresh report \u2014 numbers and storage \u2014 in one tap",
+        "Reports now include the subscription's paid-until date and plan price, so the developer sees billing at a glance"
+      ],
+      "published": false
+    },
+    {
+      "version": "9.1.2",
+      "date": "2026-12-02",
+      "title": "More accurate reporting",
+      "type": "fixed",
+      "bullets": [
+        "The health report now waits until the book has fully loaded, so it always carries the real member count and name",
+        "Pressing Send reminders now also sends a fresh report, including the storage measurement"
+      ],
+      "published": false
+    },
+    {
+      "version": "9.1.1",
+      "date": "2026-12-02",
+      "title": "Better health reporting",
+      "type": "improved",
+      "bullets": [
+        "The daily report now includes how much of the free storage the cooperative is using",
+        "Small reliability improvements to the reporting itself"
+      ],
+      "published": false
+    },
+    {
+      "version": "9.1.0",
+      "date": "2026-12-02",
+      "title": "Free plan health meter",
+      "type": "new",
+      "bullets": [
+        "Admins and the developer now see how many people are online right now, against Firebase's free limit of 100 at a time",
+        "A clear warning appears before the limit is reached, with the honest next step (upgrade, pay-as-you-go)",
+        "Each cooperative can report its health to the developer's Control Plane \u2014 no member data, just counts"
+      ],
+      "published": false
+    },
+    {
+      "version": "9.0.0",
+      "date": "2026-12-02",
+      "title": "Now available for any cooperative",
+      "type": "new",
+      "bullets": [
+        "The complete member's account book \u2014 contributions, loans, programs, distribution \u2014 now as a white-label product",
+        "Each cooperative gets its own name, logo, colors and private database",
+        "Installable on any phone, works in English or Taglish"
+      ],
+      "published": false
+    }
+  ]
+}

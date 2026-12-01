@@ -1,0 +1,37 @@
+{
+  "app_id": "coop-management",
+  "name": "Cooperative Management System",
+  "version": "9.2.0",
+  "version_note": "Adopted app: its own internal scheme is 'version 9' (database.rules.json v9); 9.0.0 maps it to semver.",
+  "integration_level": "L0",
+  "stack": "Single-file PWA (public/index.html) + Vercel serverless api/ + Firebase (Auth + Realtime Database); one Firebase/Vercel/GitHub project PER client coop",
+  "config": {
+    "file": "public/index.html (gw-config JSON block) + Vercel env",
+    "values": [
+      "firebase web config (public-safe)",
+      "vapidKey (optional)",
+      "FIREBASE_DATABASE_URL",
+      "FIREBASE_SERVICE_ACCOUNT (Vercel only, never in repo)",
+      "GEMINI_API_KEY (optional, admin AI assistant)"
+    ]
+  },
+  "tables_used": [
+    "(none on the platform Supabase \u2014 L0: own Firebase per client; listed in the platform apps registry only)"
+  ],
+  "events": {
+    "emits": [],
+    "consumes": [],
+    "note": "L0 linked app; no platform event bus",
+    "emitted": [
+      "coop.fleet_beat"
+    ]
+  },
+  "roles": {
+    "admin": "records everything, manages members",
+    "officer": "area-by-area access",
+    "member": "views own account book",
+    "developer": "licence/plan console"
+  },
+  "health_url": "(none \u2014 static PWA; the page itself is the check)",
+  "release_notes_source": "RELEASE_NOTES.json in this folder (L0: the app cannot read the platform release_notes table; its own in-app What's New ships with the app)"
+}
